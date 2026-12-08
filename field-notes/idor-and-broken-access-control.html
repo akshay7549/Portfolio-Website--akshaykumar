@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07101b">
+  <title>IDOR and broken access control: what I look for | Akshay Kumar</title>
+  <meta name="description" content="Understanding authorization failures through controlled labs, with emphasis on evidence, impact and safe verification.">
+  <meta name="author" content="Akshay Kumar">
+  <link rel="canonical" href="https://theakshaydev.space/field-notes/idor-and-broken-access-control.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="IDOR and broken access control: what I look for">
+  <meta property="og:description" content="Understanding authorization failures through controlled labs, with emphasis on evidence, impact and safe verification.">
+  <meta property="og:url" content="https://theakshaydev.space/field-notes/idor-and-broken-access-control.html">
+  <link rel="stylesheet" href="/assets/field-notes.css">
+</head>
+<body>
+  <header class="note-header">
+    <a href="/#blog">&larr; All field notes</a>
+    <a href="/">Akshay Kumar</a>
+  </header>
+  <main>
+    <article>
+      <p class="note-meta">WEB SECURITY &middot; 1 MIN READ</p>
+      <h1>IDOR and broken access control: what I look for</h1>
+      <p>Authorization should be enforced on the server for every protected resource, not assumed because a user interface hides a button.</p>
+      <p>In controlled labs, I compare requests made by different roles and check whether changing an object reference exposes another user’s resource.</p>
+      <p>The important result is evidence: what was requested, what authorization should have happened, what actually happened and what impact that creates.</p>
+    </article>
+  </main>
+</body>
+</html>

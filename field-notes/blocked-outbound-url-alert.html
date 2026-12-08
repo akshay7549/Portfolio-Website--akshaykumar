@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#07101b">
+  <title>How I investigate a blocked outbound URL alert | Akshay Kumar</title>
+  <meta name="description" content="A SOC-style workflow: validate the alert, inspect source and destination details, check context, document evidence and decide the next action.">
+  <meta name="author" content="Akshay Kumar">
+  <link rel="canonical" href="https://theakshaydev.space/field-notes/blocked-outbound-url-alert.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How I investigate a blocked outbound URL alert">
+  <meta property="og:description" content="A SOC-style workflow: validate the alert, inspect source and destination details, check context, document evidence and decide the next action.">
+  <meta property="og:url" content="https://theakshaydev.space/field-notes/blocked-outbound-url-alert.html">
+  <link rel="stylesheet" href="/assets/field-notes.css">
+</head>
+<body>
+  <header class="note-header">
+    <a href="/#blog">&larr; All field notes</a>
+    <a href="/">Akshay Kumar</a>
+  </header>
+  <main>
+    <article>
+      <p class="note-meta">SOC &middot; 1 MIN READ</p>
+      <h1>How I investigate a blocked outbound URL alert</h1>
+      <p>I begin by validating the alert: timestamp, source IP and port, destination IP and port, URL, application, rule and action.</p>
+      <p>Next I establish context. Was the request expected? Which endpoint and user generated it? Does the destination have a known reputation or threat-intelligence history?</p>
+      <p>Finally I document evidence, confirm whether the control successfully blocked the connection, and escalate when the surrounding activity suggests compromise or repeated malicious intent.</p>
+    </article>
+  </main>
+</body>
+</html>
