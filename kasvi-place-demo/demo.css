@@ -24,6 +24,7 @@ h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 5.4rem); letter-spacing: -.045em; 
 h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); margin: 0 0 1rem; }
 h3 { font-size: 1.25rem; margin: 0 0 .45rem; }
 .hero p:not(.eyebrow) { max-width: 40ch; }
+picture { display: block; min-width: 0; }
 .hero-photo, .room img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .hero-photo { border-radius: 1rem; }
 
