@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <meta name="description" content="Explore the Kasvi Palace room showcase and try the sample booking flow from Akshay Kumar’s portfolio.">
+  <link rel="canonical" href="https://theakshaydev.space/kasvi-place-demo/">
+  <title>Kasvi Palace | Hotel booking demo</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="booking.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="/#kasvi-place">← Portfolio</a>
+      <a href="https://kasvi-place.onrender.com/">Original Flask app ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hotel-name">
+      <div>
+        <p class="eyebrow">Hotel booking demo</p>
+        <h1 id="hotel-name">Kasvi Palace</h1>
+        <p>Explore the rooms, pick sample dates and preview the booking summary. This portfolio demo doesn’t send reservations.</p>
+        <div class="actions">
+          <a class="button" href="#rooms">Explore rooms</a>
+          <a class="button secondary" href="#booking">Try a booking</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="hotel.jpg" width="960" height="640" alt="Guest room at Kasvi Palace">
+    </section>
+
+    <section id="rooms" aria-labelledby="rooms-title">
+      <h2 id="rooms-title">Rooms and suites</h2>
+      <div class="room-list">
+        <article class="room">
+          <img src="deluxe.jpg" width="480" height="320" alt="Deluxe room at Kasvi Palace" loading="lazy">
+          <div><h3>Deluxe Room</h3><a href="#booking" data-room="Deluxe Room">Select Deluxe Room</a></div>
+        </article>
+        <article class="room">
+          <img src="executive.jpg" width="480" height="320" alt="Executive suite at Kasvi Palace" loading="lazy">
+          <div><h3>Executive Suite</h3><a href="#booking" data-room="Executive Suite">Select Executive Suite</a></div>
+        </article>
+        <article class="room">
+          <img src="super-deluxe.jpg" width="480" height="320" alt="Super deluxe room at Kasvi Palace" loading="lazy">
+          <div><h3>Super Deluxe</h3><a href="#booking" data-room="Super Deluxe">Select Super Deluxe</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="booking" class="booking" aria-labelledby="booking-title">
+      <div>
+        <h2 id="booking-title">Try a booking</h2>
+        <p>Use any future dates to see a sample confirmation. No personal details are required.</p>
+      </div>
+      <form id="booking-form">
+        <label>Room
+          <select id="room" required>
+            <option>Deluxe Room</option>
+            <option>Executive Suite</option>
+            <option>Super Deluxe</option>
+          </select>
+        </label>
+        <div class="dates">
+          <label>Check-in <input id="check-in" type="date" required></label>
+          <label>Check-out <input id="check-out" type="date" required></label>
+        </div>
+        <button class="button" id="preview-booking" type="submit" disabled>Preview booking</button>
+        <p id="booking-result" role="status"></p>
+        <noscript><p>Enable JavaScript to try the booking preview.</p></noscript>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

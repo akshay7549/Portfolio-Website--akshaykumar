@@ -90,4 +90,4 @@ The hosting ZIP includes these updates. GitHub source publication does not deplo
 
 Validation: browser checks at 320x740, 390x844, 768x1024 and 1440x900; zero horizontal overflow at those sizes, mobile menu and Home/Contact navigation, article dialog reading-time labels, focus containment, Escape dismissal and focus return. JavaScript syntax and local asset/anchor checks also pass.
 
-To rebuild the upload ZIP with PowerShell, run `Compress-Archive -Path index.html, web-development.html, privacy.html, robots.txt, sitemap.xml, assets, api, field-notes -DestinationPath akshay-portfolio-updated-hosting.zip -Force`.
+To rebuild the upload ZIP with PowerShell, run `Compress-Archive -Path index.html, web-development.html, privacy.html, robots.txt, sitemap.xml, assets, api, field-notes, kasvi-place-demo -DestinationPath akshay-portfolio-updated-hosting.zip -Force`.
