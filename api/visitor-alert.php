@@ -25,7 +25,7 @@ if (!str_starts_with(strtolower($_SERVER['CONTENT_TYPE'] ?? ''), 'application/js
 $input = json_decode((string) file_get_contents('php://input', false, null, 0, 2049), true);
 if (!is_array($input) || ($input['consent'] ?? false) !== true
     || !preg_match('/^[a-f0-9-]{32,36}$/D', (string) ($input['session'] ?? ''))
-    || !in_array($input['page'] ?? '', ['/', '/index.html', '/web-development.html'], true)) respond(400, ['ok' => false]);
+    || !in_array($input['page'] ?? '', ['/', '/index.html', '/web-development/', '/web-development/index.html', '/web-development.html'], true)) respond(400, ['ok' => false]);
 if (!function_exists('curl_init')) respond(503, ['ok' => false]);
 $ip = $_SERVER['REMOTE_ADDR'] ?? '';
 // Only trust the CDN IP header when the immediate peer is Cloudflare.

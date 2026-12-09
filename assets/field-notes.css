@@ -29,3 +29,8 @@ main { padding-block: clamp(2rem, 8vw, 5rem); }
 .note-meta { color: #39e58c; font-size: .8rem; font-weight: 650; letter-spacing: .08em; }
 h1 { margin-block: .5rem 1.5rem; font-size: clamp(1.9rem, 5vw, 3.2rem); line-height: 1.14; }
 article p:not(.note-meta) { max-width: 65ch; color: #adbfce; }
+
+.journey-chapters { margin-block: 2.5rem 0; padding-inline-start: 1.5rem; }
+.journey-chapters > li + li { margin-block-start: 2rem; }
+.journey-chapters h2 { font-size: 1.3rem; line-height: 1.25; }
+.journey-chapters blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: 2px solid #35d6ff; }

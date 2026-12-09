@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://theakshaydev.space/</loc></url>
-  <url><loc>https://theakshaydev.space/web-development.html</loc></url>
+  <url><loc>https://theakshaydev.space/web-development/</loc></url>
   <url><loc>https://theakshaydev.space/field-notes/cisco-networking-lab.html</loc></url>
   <url><loc>https://theakshaydev.space/field-notes/linux-security-checklist.html</loc></url>
   <url><loc>https://theakshaydev.space/field-notes/blocked-outbound-url-alert.html</loc></url>
   <url><loc>https://theakshaydev.space/field-notes/idor-and-broken-access-control.html</loc></url>
   <url><loc>https://theakshaydev.space/field-notes/cybersecurity-home-lab.html</loc></url>
   <url><loc>https://theakshaydev.space/kasvi-place-demo/</loc></url>
+  <url><loc>https://theakshaydev.space/field-notes/my-journey/</loc></url>
 </urlset>

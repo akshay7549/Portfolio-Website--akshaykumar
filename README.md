@@ -83,11 +83,11 @@ The hosting ZIP includes these updates. GitHub source publication does not deplo
 - The hero starts with the name, role and action buttons. At widths of 1024px and up, the portrait and skills cards sit alongside the introduction. On smaller screens they follow the introduction.
 - Home, section and Journey anchors account for the sticky header. Decorative elements do not create horizontal overflow.
 - Contact labels and values use separate stacked rows, including wrapping for long email addresses. Mobile action buttons have a minimum 44px height.
-- All five field-note cards link to their own pages. The sitemap includes each article URL.
-- Journey is inside the main landmark, before Contact and the footer.
+- The Blog links to five technical field notes and a standalone career journey. The sitemap includes each article URL.
+- The homepage's My Journey button opens its card in the Blog. The full story lives at /field-notes/my-journey/.
 - Canonical URL, Open Graph and Twitter metadata reference the production domain and existing portrait asset.
 - Project dialogs link to the relevant repositories. Research links distinguish direct posts from general LinkedIn profile references; exact ICETCE and ISBM post URLs still need to be supplied.
 
 Validation: browser checks at 320x740, 390x844, 768x1024 and 1440x900; zero horizontal overflow at those sizes, mobile menu and Home/Contact navigation, article dialog reading-time labels, focus containment, Escape dismissal and focus return. JavaScript syntax and local asset/anchor checks also pass.
 
-To rebuild the upload ZIP with PowerShell, run `Compress-Archive -Path index.html, web-development.html, privacy.html, robots.txt, sitemap.xml, assets, api, field-notes, kasvi-place-demo -DestinationPath akshay-portfolio-updated-hosting.zip -Force`.
+To rebuild the upload ZIP with PowerShell, run `Compress-Archive -Path index.html, web-development.html, web-development, privacy.html, robots.txt, sitemap.xml, assets, api, field-notes, kasvi-place-demo -DestinationPath akshay-portfolio-updated-hosting.zip -Force`.
