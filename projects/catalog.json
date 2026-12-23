@@ -1,12 +1,12 @@
 [
   {
     "slug": "kashvi-palace-qr-ordering",
-    "title": "Kashvi Palace QR Ordering",
+    "title": "Kashvi Palace Restaurant POS",
     "group": "Applications",
     "category": "HOSPITALITY · RESTAURANT OPERATIONS",
-    "summary": "A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.",
+    "summary": "Browser-based restaurant POS with PIN-free table and room ordering, offline cash billing, and AI menu insights.",
     "problem": "Kashvi Palace Restaurant @99 needed one ordering flow for restaurant guests and room service. Staff had to know where every order came from and keep repeat kitchen tickets under control.",
-    "contribution": "I configured the Kashvi Palace deployment on the open-source Satisfecho POS, loaded the restaurant menu, added guest services and order safeguards, and verified the full flow through public HTTPS.",
+    "contribution": "I built Kashvi Palace on the open-source Satisfecho POS. I loaded the restaurant menu, connected guest ordering to kitchen and reception, and added a browser cash desk and owner-only demand forecasts.",
     "stack": [
       "Angular",
       "FastAPI",
@@ -15,6 +15,8 @@
       "Docker",
       "Caddy",
       "Cloudflare Tunnel",
+      "IndexedDB",
+      "Service Worker",
       "n8n"
     ],
     "stats": [
@@ -37,15 +39,6 @@
     ],
     "links": [
       {
-        "label": "Try the table demo",
-        "url": "https://storm-period-anything-travelers.trycloudflare.com/menu/dc7d3d52-79de-43e6-a7bd-3cc6a71744b2",
-        "primary": true
-      },
-      {
-        "label": "Try the room-service demo",
-        "url": "https://storm-period-anything-travelers.trycloudflare.com/menu/d9cb8f7c-ecd5-4cff-ba60-bb6c85f4131a"
-      },
-      {
         "label": "Satisfecho upstream project",
         "url": "https://github.com/satisfecho/pos"
       }
@@ -66,9 +59,36 @@
         "alt": "Room 01 guest services and menu screen in Kashvi Palace",
         "caption": "Room 01 opens with the matching location and guest service shortcuts.",
         "cover": true
+      },
+      {
+        "src": "/assets/projects/kashvi-palace/offline-cash-desk.jpg",
+        "alt": "Kashvi browser cash desk showing a ₹148 receipt queued while offline",
+        "caption": "A two-item cash receipt stays on the cashier device after an offline page reload."
+      },
+      {
+        "src": "/assets/projects/kashvi-palace/ai-menu-insights.jpg",
+        "alt": "Kashvi owner menu insights with seven-day forecasts and a sample data label",
+        "caption": "The owner’s menu insights show sample demand forecasts and identify a dish with too little sales history."
       }
     ],
     "sections": [
+      {
+        "title": "Offline billing and AI menu insights",
+        "items": [
+          [
+            "Cash billing in the browser",
+            "Staff open the cash desk while online to prepare the device. During an outage they can build a multi-item bill, record the exact cash collected and print a provisional receipt."
+          ],
+          [
+            "Reconnect and reconcile",
+            "Receipts stay in the browser and sync to the POS payment ledger when the same cashier reconnects. Retried receipts keep one order reference. Price conflicts stay visible for staff review."
+          ],
+          [
+            "Owner-only demand forecasts",
+            "The insights screen uses eight weeks of recorded paid sales to show units sold and estimate seven-day demand per dish. It flags sparse histories and offers a clearly labeled sample view."
+          ]
+        ]
+      },
       {
         "title": "Guest ordering",
         "items": [

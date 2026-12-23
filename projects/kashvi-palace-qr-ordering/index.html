@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081320">
-  <title>Kashvi Palace QR Ordering | Akshay Kumar</title>
-  <meta name="description" content="A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.">
+  <title>Kashvi Palace Restaurant POS | Akshay Kumar</title>
+  <meta name="description" content="Browser-based restaurant POS with PIN-free table and room ordering, offline cash billing, and AI menu insights.">
   <link rel="canonical" href="https://theakshaydev.space/projects/kashvi-palace-qr-ordering/">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Kashvi Palace QR Ordering | Akshay Kumar">
-  <meta property="og:description" content="A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.">
+  <meta property="og:title" content="Kashvi Palace Restaurant POS | Akshay Kumar">
+  <meta property="og:description" content="Browser-based restaurant POS with PIN-free table and room ordering, offline cash billing, and AI menu insights.">
   <meta property="og:url" content="https://theakshaydev.space/projects/kashvi-palace-qr-ordering/">
   <meta property="og:image" content="https://theakshaydev.space/assets/projects/kashvi-palace/room-service.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,10 +33,10 @@
     <section class="project-hero has-cover">
       <div class="hero-content">
         <p class="eyebrow">HOSPITALITY · RESTAURANT OPERATIONS</p>
-        <h1>Kashvi Palace QR Ordering</h1>
-        <p class="lead">A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.</p>
-        <ul class="chips" aria-label="Technologies"><li>Angular</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Caddy</li><li>Cloudflare Tunnel</li><li>n8n</li></ul>
-        <div class="actions"><a href="https://storm-period-anything-travelers.trycloudflare.com/menu/dc7d3d52-79de-43e6-a7bd-3cc6a71744b2" class="button primary" target="_blank" rel="noopener noreferrer">Try the table demo ↗</a> <a href="https://storm-period-anything-travelers.trycloudflare.com/menu/d9cb8f7c-ecd5-4cff-ba60-bb6c85f4131a" class="button" target="_blank" rel="noopener noreferrer">Try the room-service demo ↗</a> <a href="https://github.com/satisfecho/pos" class="button" target="_blank" rel="noopener noreferrer">Satisfecho upstream project ↗</a></div>
+        <h1>Kashvi Palace Restaurant POS</h1>
+        <p class="lead">Browser-based restaurant POS with PIN-free table and room ordering, offline cash billing, and AI menu insights.</p>
+        <ul class="chips" aria-label="Technologies"><li>Angular</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Caddy</li><li>Cloudflare Tunnel</li><li>IndexedDB</li><li>Service Worker</li><li>n8n</li></ul>
+        <div class="actions"><a href="https://github.com/satisfecho/pos" class="button" target="_blank" rel="noopener noreferrer">Satisfecho upstream project ↗</a></div>
       </div>
       <figure class="product-shot"><img src="/assets/projects/kashvi-palace/room-service.jpg" alt="Room 01 guest services and menu screen in Kashvi Palace" fetchpriority="high" decoding="async"></figure>
     </section>
@@ -45,7 +45,7 @@
       <h2>Overview</h2>
       <div class="feature-grid">
         <div><h3>The problem</h3><p>Kashvi Palace Restaurant @99 needed one ordering flow for restaurant guests and room service. Staff had to know where every order came from and keep repeat kitchen tickets under control.</p></div>
-        <div><h3>My contribution</h3><p>I configured the Kashvi Palace deployment on the open-source Satisfecho POS, loaded the restaurant menu, added guest services and order safeguards, and verified the full flow through public HTTPS.</p></div>
+        <div><h3>My contribution</h3><p>I built Kashvi Palace on the open-source Satisfecho POS. I loaded the restaurant menu, connected guest ordering to kitchen and reception, and added a browser cash desk and owner-only demand forecasts.</p></div>
       </div>
     </section>
     <section class="detail-section" id="screenshots">
@@ -69,6 +69,18 @@
           </a>
           <figcaption>Room 01 opens with the matching location and guest service shortcuts.</figcaption>
         </figure>
+        <figure class="shot">
+          <a href="/assets/projects/kashvi-palace/offline-cash-desk.jpg" data-gallery-image data-caption="A two-item cash receipt stays on the cashier device after an offline page reload.">
+            <img src="/assets/projects/kashvi-palace/offline-cash-desk.jpg" alt="Kashvi browser cash desk showing a ₹148 receipt queued while offline" loading="lazy" decoding="async">
+          </a>
+          <figcaption>A two-item cash receipt stays on the cashier device after an offline page reload.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/assets/projects/kashvi-palace/ai-menu-insights.jpg" data-gallery-image data-caption="The owner’s menu insights show sample demand forecasts and identify a dish with too little sales history.">
+            <img src="/assets/projects/kashvi-palace/ai-menu-insights.jpg" alt="Kashvi owner menu insights with seven-day forecasts and a sample data label" loading="lazy" decoding="async">
+          </a>
+          <figcaption>The owner’s menu insights show sample demand forecasts and identify a dish with too little sales history.</figcaption>
+        </figure>
       </div>
     </section>
     <dialog class="photo-dialog" data-gallery-dialog aria-labelledby="photo-title">
@@ -83,6 +95,7 @@
         <button type="button" data-gallery-next aria-label="Next image">→</button>
       </div>
     </dialog>
+    <section class="detail-section"><h2>Offline billing and AI menu insights</h2><div class="feature-grid"><div><h3>Cash billing in the browser</h3><p>Staff open the cash desk while online to prepare the device. During an outage they can build a multi-item bill, record the exact cash collected and print a provisional receipt.</p></div><div><h3>Reconnect and reconcile</h3><p>Receipts stay in the browser and sync to the POS payment ledger when the same cashier reconnects. Retried receipts keep one order reference. Price conflicts stay visible for staff review.</p></div><div><h3>Owner-only demand forecasts</h3><p>The insights screen uses eight weeks of recorded paid sales to show units sold and estimate seven-day demand per dish. It flags sparse histories and offers a clearly labeled sample view.</p></div></div></section>
     <section class="detail-section"><h2>Guest ordering</h2><div class="feature-grid"><div><h3>Location-specific QR</h3><p>Guests scan the QR for an active table or room and place an order without entering a PIN.</p></div><div><h3>Guest services</h3><p>The menu includes order confirmation, an estimated delivery window, waiter calls, guest Wi-Fi information and feedback.</p></div><div><h3>Payment choices</h3><p>Guests can request cash collection at their table or room, or pay cash at reception.</p></div></div></section>
     <section class="detail-section"><h2>Kitchen and reception</h2><div class="feature-grid"><div><h3>Same ticket, correct location</h3><p>Orders reach Main Kitchen and the reception order queue with the correct table or room label.</p></div><div><h3>Repeat order controls</h3><p>Repeated checkout submissions return the original order. Quantity and submission-rate limits protect active locations from bursts.</p></div><div><h3>Kitchen order tickets</h3><p>Unchanged KOTs are blocked. A changed order can issue an updated ticket. Only an owner or manager can reprint with a reason.</p></div></div></section>
     <section class="detail-section"><h2>Management and integrations</h2><div class="feature-grid"><div><h3>Owner dashboard</h3><p>The owner can maintain the menu and stock and review guest submissions, print activity, reprints and cancellations in Order Audit.</p></div><div><h3>Automation</h3><p>n8n prepares new-order alerts and the previous-day sales report. WhatsApp delivery needs an approved Meta sender and templates.</p></div><div><h3>Demo boundaries</h3><p>The Cloudflare preview runs from Docker and can be offline when the host is unavailable. Merchant checkout and physical printer installation are separate setup steps.</p></div></div></section>
