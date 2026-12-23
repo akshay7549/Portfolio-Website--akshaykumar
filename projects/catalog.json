@@ -39,6 +39,11 @@
     ],
     "links": [
       {
+        "label": "Open the live Kashvi Palace menu",
+        "url": "https://kashvi-palace.aangan-hotels-akshay.workers.dev/",
+        "primary": true
+      },
+      {
         "label": "Satisfecho upstream project",
         "url": "https://github.com/satisfecho/pos"
       }
