@@ -4,9 +4,9 @@
     "title": "Kashvi Palace Restaurant POS",
     "group": "Applications",
     "category": "HOSPITALITY · RESTAURANT OPERATIONS",
-    "summary": "Browser-based restaurant POS with PIN-free table and room ordering, offline cash billing, and AI menu insights.",
+    "summary": "A browser-based POS I delivered for Kashvi Palace Restaurant @99, with PIN-free QR ordering, offline cash billing, and AI menu insights.",
     "problem": "Kashvi Palace Restaurant @99 needed one ordering flow for restaurant guests and room service. Staff had to know where every order came from and keep repeat kitchen tickets under control.",
-    "contribution": "I built Kashvi Palace on the open-source Satisfecho POS. I loaded the restaurant menu, connected guest ordering to kitchen and reception, and added a browser cash desk and owner-only demand forecasts.",
+    "contribution": "As the software provider, I customized and deployed the open-source Satisfecho POS for Kashvi Palace Restaurant @99. I configured QR ordering for tables and rooms, connected the kitchen and reception workflows, and added offline cash billing and owner-only demand forecasts.",
     "stack": [
       "Angular",
       "FastAPI",
