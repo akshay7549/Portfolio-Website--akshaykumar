@@ -1,0 +1,587 @@
+[
+  {
+    "slug": "kashvi-palace-qr-ordering",
+    "title": "Kashvi Palace QR Ordering",
+    "group": "Applications",
+    "category": "HOSPITALITY · RESTAURANT OPERATIONS",
+    "summary": "A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.",
+    "problem": "Kashvi Palace Restaurant @99 needed one ordering flow for restaurant guests and room service. Staff had to know where every order came from and keep repeat kitchen tickets under control.",
+    "contribution": "I configured the Kashvi Palace deployment on the open-source Satisfecho POS, loaded the restaurant menu, added guest services and order safeguards, and verified the full flow through public HTTPS.",
+    "stack": [
+      "Angular",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Caddy",
+      "Cloudflare Tunnel",
+      "n8n"
+    ],
+    "stats": [
+      [
+        "199",
+        "menu items"
+      ],
+      [
+        "10",
+        "dining tables"
+      ],
+      [
+        "19",
+        "room-service locations"
+      ],
+      [
+        "4",
+        "reception logins"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Try the table demo",
+        "url": "https://storm-period-anything-travelers.trycloudflare.com/menu/dc7d3d52-79de-43e6-a7bd-3cc6a71744b2",
+        "primary": true
+      },
+      {
+        "label": "Try the room-service demo",
+        "url": "https://storm-period-anything-travelers.trycloudflare.com/menu/d9cb8f7c-ecd5-4cff-ba60-bb6c85f4131a"
+      },
+      {
+        "label": "Satisfecho upstream project",
+        "url": "https://github.com/satisfecho/pos"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/kashvi-palace/menu.jpg",
+        "alt": "Kashvi Palace QR guest menu showing food photos and biryani prices",
+        "caption": "Table menu with illustrative food photos, category navigation and prices."
+      },
+      {
+        "src": "/assets/projects/kashvi-palace/dish.jpg",
+        "alt": "Chicken Biryani detail in the live Kashvi ordering app",
+        "caption": "Dish details, item price and ordering controls in the guest menu."
+      },
+      {
+        "src": "/assets/projects/kashvi-palace/room-service.jpg",
+        "alt": "Room 01 guest services and menu screen in Kashvi Palace",
+        "caption": "Room 01 opens with the matching location and guest service shortcuts.",
+        "cover": true
+      }
+    ],
+    "sections": [
+      {
+        "title": "Guest ordering",
+        "items": [
+          [
+            "Location-specific QR",
+            "Guests scan the QR for an active table or room and place an order without entering a PIN."
+          ],
+          [
+            "Guest services",
+            "The menu includes order confirmation, an estimated delivery window, waiter calls, guest Wi-Fi information and feedback."
+          ],
+          [
+            "Payment choices",
+            "Guests can request cash collection at their table or room, or pay cash at reception."
+          ]
+        ]
+      },
+      {
+        "title": "Kitchen and reception",
+        "items": [
+          [
+            "Same ticket, correct location",
+            "Orders reach Main Kitchen and the reception order queue with the correct table or room label."
+          ],
+          [
+            "Repeat order controls",
+            "Repeated checkout submissions return the original order. Quantity and submission-rate limits protect active locations from bursts."
+          ],
+          [
+            "Kitchen order tickets",
+            "Unchanged KOTs are blocked. A changed order can issue an updated ticket. Only an owner or manager can reprint with a reason."
+          ]
+        ]
+      },
+      {
+        "title": "Management and integrations",
+        "items": [
+          [
+            "Owner dashboard",
+            "The owner can maintain the menu and stock and review guest submissions, print activity, reprints and cancellations in Order Audit."
+          ],
+          [
+            "Automation",
+            "n8n prepares new-order alerts and the previous-day sales report. WhatsApp delivery needs an approved Meta sender and templates."
+          ],
+          [
+            "Demo boundaries",
+            "The Cloudflare preview runs from Docker and can be offline when the host is unavailable. Merchant checkout and physical printer installation are separate setup steps."
+          ]
+        ]
+      }
+    ],
+    "verification": "Public HTTPS tests placed PIN-free dining and room-service orders and matched both staff feeds. A concurrent retry added one serving, a closed location rejected orders, and the KOT tests covered duplicate blocks, updated tickets, manager reprints and cancellation audit entries. Printing was checked with the browser preview."
+  },
+  {
+    "slug": "nextgen-lapy-world",
+    "title": "NextGen Lapy World",
+    "group": "Websites",
+    "category": "LIVE BUSINESS WEBSITE",
+    "summary": "Customers can request a repair, follow progress with a tracking ID, browse devices and contact the shop through WhatsApp.",
+    "problem": "Help customers find repair services, request support and follow their repair without losing context.",
+    "contribution": "Built the customer-facing website with device-specific service discovery, repair booking, tracking and a product catalogue.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Booking workflow"
+    ],
+    "links": [
+      {
+        "label": "Live website",
+        "url": "https://nextgenlapyworld.in/"
+      },
+      {
+        "label": "Project post on LinkedIn",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7519474196138291200/"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/nextgen-live-preview.jpg",
+        "alt": "NextGen Lapy World live homepage",
+        "caption": "Live website screenshot captured on 24 October 2026."
+      }
+    ]
+  },
+  {
+    "slug": "sukoon-wellness-spa",
+    "title": "Sukoon Wellness & Spa",
+    "group": "Applications",
+    "category": "LIVE BUSINESS PLATFORM",
+    "summary": "A live booking and operations platform covering CRM, billing, inventory and reports. The October 2026 project post identifies the deployed stack as Laravel, PHP and MySQL.",
+    "problem": "Bring customer bookings and day-to-day spa operations into one business platform.",
+    "contribution": "Developed booking workflows, staff allocation with double-booking protection, staff dashboards, role-based access and business management features.",
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL"
+    ],
+    "links": [
+      {
+        "label": "Live website",
+        "url": "https://sukoonwellnessandspa.in/"
+      },
+      {
+        "label": "Project walkthrough",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7516279149158653952/"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/sukoon-live-preview.jpg",
+        "alt": "Sukoon Wellness & Spa project preview",
+        "caption": "Actual public homepage captured on 17 October 2026."
+      }
+    ]
+  },
+  {
+    "slug": "khushi-decoration",
+    "title": "Khushi Decoration & Seasonal Store",
+    "group": "Websites",
+    "category": "HTML · CSS · JAVASCRIPT",
+    "summary": "A browsable catalogue covering decoration collections, bouquets, gifts and wedding car decoration, published with GitHub Pages.",
+    "problem": "Make a local shop’s decoration collections and services easy to explore online.",
+    "contribution": "Built a responsive showcase with category filters, gallery controls, a photo viewer and an interactive shop map.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "links": [
+      {
+        "label": "Live website",
+        "url": "https://akshay7549.github.io/khushi-decoration/"
+      },
+      {
+        "label": "View repository",
+        "url": "https://github.com/akshay7549/khushi-decoration"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/khushi-live-preview.jpg",
+        "alt": "Khushi Decoration live homepage",
+        "caption": "Live website screenshot captured on 24 October 2026."
+      },
+      {
+        "src": "/assets/projects/khushi-collection.jpg",
+        "alt": "Khushi Decoration live shop page",
+        "caption": "A captured view of the decoration site below its opening section."
+      }
+    ]
+  },
+  {
+    "slug": "stafforbit",
+    "title": "StaffOrbit",
+    "group": "Applications",
+    "category": "DJANGO · MULTI-TENANT HR & PAYROLL",
+    "summary": "The hosted pilot supports attendance close, payroll review and finalization, and company-branded PDF payslips. Payroll teams can export bank transfer files, track UTR references and prepare TallyPrime journal vouchers. PostgreSQL tests cover company isolation, role permissions and payroll workflows.",
+    "problem": "HR service providers need to manage attendance, approvals and salary processing for several client companies while keeping each company's records separate.",
+    "contribution": "I built company-specific sign-in and role-based access for Provider, HR Admin, Payroll, Manager and Employee. HR manages employee records and payroll access, managers review their teams' requests, and employees can apply for leave and download published payslips.",
+    "stack": [
+      "Django",
+      "PostgreSQL",
+      "Docker",
+      "Cloudflare"
+    ],
+    "links": [
+      {
+        "label": "Live app sign-in",
+        "url": "https://stafforbit.aangan-hotels-akshay.workers.dev/login/"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/stafforbit-sign-in.jpg",
+        "alt": "StaffOrbit company workspace sign-in screen",
+        "caption": "Public sign-in for a company workspace. Employee and payroll screens require staff access."
+      }
+    ]
+  },
+  {
+    "slug": "sweety-voice-assistant",
+    "title": "Sweety Voice Assistant",
+    "group": "Applications",
+    "category": "PYTHON · WINDOWS DESKTOP APP",
+    "summary": "An installable release for Windows 10/11 x64 with on-device speech recognition and optional Gemini Live conversation when configured.",
+    "problem": "Make everyday Windows tasks accessible through Hindi and Hinglish voice commands.",
+    "contribution": "Built a wake-word microphone toolbar and integrated local Whisper speech recognition with Windows app launching, Chrome search and reminders.",
+    "stack": [
+      "Python",
+      "Whisper",
+      "Windows"
+    ],
+    "links": [
+      {
+        "label": "View source",
+        "url": "https://github.com/akshay7549/Sweety-Voice-Assistant"
+      },
+      {
+        "label": "Windows release",
+        "url": "https://github.com/akshay7549/Sweety-Voice-Assistant/releases/latest"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/sweety-banner.svg",
+        "alt": "Sweety project banner",
+        "caption": "Official Sweety project banner."
+      },
+      {
+        "src": "/assets/projects/sweety-release.jpg",
+        "alt": "Sweety Voice Assistant release page on GitHub",
+        "caption": "Published Windows release and setup notes."
+      }
+    ]
+  },
+  {
+    "slug": "kashvi-tech",
+    "title": "Kashvi Tech",
+    "group": "Websites",
+    "category": "DJANGO · AGENCY WEBSITE",
+    "summary": "A responsive service showcase.",
+    "problem": "Present a digital agency’s web, app and cloud services through a responsive website.",
+    "contribution": "Built a Django website showcasing the agency’s services.",
+    "stack": [
+      "Django",
+      "HTML",
+      "CSS"
+    ],
+    "links": [
+      {
+        "label": "View repository",
+        "url": "https://github.com/akshay7549/kashvitech"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/kashvi-tech-source.jpg",
+        "alt": "Kashvi Tech agency website source repository",
+        "caption": "Repository and project documentation for the Django agency site."
+      }
+    ]
+  },
+  {
+    "slug": "kasvi-place-booking",
+    "title": "Kasvi Place",
+    "group": "Websites",
+    "category": "FLASK · HOTEL WEBSITE",
+    "summary": "A hotel website with booking and contact workflows, documented in the LinkedIn project showcase.",
+    "problem": "Let visitors explore a hotel, book rooms and get in touch from one website.",
+    "contribution": "Worked on the responsive hotel website with Flask, Tailwind CSS and SQLite, including room booking, a contact form and an admin panel.",
+    "stack": [
+      "Flask",
+      "Tailwind CSS",
+      "SQLite"
+    ],
+    "links": [
+      {
+        "label": "Try the booking demo",
+        "url": "/kasvi-place-demo/"
+      },
+      {
+        "label": "Original Flask app (may take a minute to start)",
+        "url": "https://kasvi-place.onrender.com/"
+      },
+      {
+        "label": "Project showcase",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7352798048512589824/"
+      },
+      {
+        "label": "View repository",
+        "url": "https://github.com/akshay7549/kasvi-place"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/kasvi-linkedin-preview.jpg",
+        "alt": "Kasvi Place project preview",
+        "caption": "Original project screenshot shared on LinkedIn."
+      },
+      {
+        "src": "/assets/projects/kasvi-place-booking.jpg",
+        "alt": "Kasvi Place hotel booking demo",
+        "caption": "Hotel booking demo with the public room and booking experience.",
+        "cover": true
+      }
+    ]
+  },
+  {
+    "slug": "ai-cctv-surveillance",
+    "title": "AI CCTV Surveillance",
+    "group": "Applications",
+    "category": "PYTHON · COMPUTER VISION",
+    "summary": "A surveillance workflow combining detection, notification and evidence review.",
+    "problem": "Connect real-time suspicious-activity detection with alerts and evidence recording.",
+    "contribution": "Built a Python/OpenCV and YOLOv8 system with SMS alerts, saved evidence clips and a Flask dashboard.",
+    "stack": [
+      "Python",
+      "OpenCV",
+      "YOLOv8",
+      "Flask"
+    ],
+    "links": [
+      {
+        "label": "View repository",
+        "url": "https://github.com/akshay7549/CCTV-project"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/cctv-repository.jpg",
+        "alt": "AI CCTV Surveillance public source repository",
+        "caption": "Source and documentation for the surveillance application."
+      }
+    ]
+  },
+  {
+    "slug": "portfolio-web-apps",
+    "title": "Portfolio & Web Apps",
+    "group": "Websites",
+    "category": "WEB DEVELOPMENT",
+    "summary": "Working web interfaces supported by deployment and troubleshooting practice.",
+    "problem": "Present projects and build usable web interfaces across screen sizes.",
+    "contribution": "Built responsive portfolio and web application projects using HTML, CSS, JavaScript and Python.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "links": [
+      {
+        "label": "Portfolio repository",
+        "url": "https://github.com/akshay7549/Portfolio-Website--akshaykumar"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/portfolio-home.jpg",
+        "alt": "Akshay Kumar's portfolio homepage",
+        "caption": "The portfolio introduces my software development, networking and research work."
+      },
+      {
+        "src": "/assets/projects/portfolio-projects.jpg",
+        "alt": "The portfolio project catalogue",
+        "caption": "The project listing supports search, category filters and direct links to each detail page."
+      }
+    ]
+  },
+  {
+    "slug": "python-inventory",
+    "title": "Python Inventory Management",
+    "group": "Applications",
+    "category": "PYTHON · INVENTORY",
+    "summary": "A source-available inventory application demonstrating Python application logic and input handling.",
+    "problem": "Simplify inventory tracking and management for stores and warehouses.",
+    "contribution": "Developed a Python inventory management project as part of my internship work.",
+    "stack": [
+      "Python",
+      "Inventory"
+    ],
+    "links": [
+      {
+        "label": "View repository",
+        "url": "https://github.com/akshay7549/BrainWave-task-2"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/inventory-github-preview.jpg",
+        "alt": "Inventory Management System GitHub documentation",
+        "caption": "GitHub README screenshot captured on 24 October 2026. Project documentation preview."
+      }
+    ]
+  },
+  {
+    "slug": "python-atm",
+    "title": "Python ATM Interface",
+    "group": "Applications",
+    "category": "PYTHON · APPLICATION LOGIC",
+    "summary": "An educational Python project demonstrating essential ATM operations, with source code available on GitHub.",
+    "problem": "Practice modelling familiar banking operations in a Python application.",
+    "contribution": "Built an ATM interface simulation with user input handling and application logic.",
+    "stack": [
+      "Python",
+      "Application logic"
+    ],
+    "links": [
+      {
+        "label": "View repository",
+        "url": "https://github.com/akshay7549/brainwaves"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/atm-github-preview.jpg",
+        "alt": "ATM Interface Project GitHub documentation",
+        "caption": "GitHub README screenshot captured on 24 October 2026. Project documentation preview."
+      }
+    ]
+  },
+  {
+    "slug": "network-simulation-lab",
+    "title": "Network Simulation Lab",
+    "group": "Networking & labs",
+    "category": "NETWORKING LAB",
+    "summary": "A lab environment for testing connectivity and troubleshooting network configurations.",
+    "problem": "Practice routing and switching in a repeatable environment without relying on a production network.",
+    "contribution": "Designed router and switch topologies in Cisco Packet Tracer and practiced IP addressing, subnetting, VLANs and routing.",
+    "stack": [
+      "Cisco Packet Tracer",
+      "VLANs",
+      "Routing"
+    ],
+    "links": [
+      {
+        "label": "Read the field note",
+        "url": "/field-notes/cisco-networking-lab.html"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/network-lab-notes.jpg",
+        "alt": "Networking lab field note",
+        "caption": "Written walkthrough of the Cisco Packet Tracer networking lab."
+      }
+    ]
+  },
+  {
+    "slug": "security-home-lab",
+    "title": "Security Home Lab",
+    "group": "Networking & labs",
+    "category": "SECURITY LAB",
+    "summary": "A virtualized environment for repeating scanning and Linux exercises safely.",
+    "problem": "Create an isolated environment for Linux practice and controlled security testing.",
+    "contribution": "Configured Kali Linux and Ubuntu virtual machines with VMware and practiced vulnerability scanning with Nmap.",
+    "stack": [
+      "Linux",
+      "VMware",
+      "Nmap"
+    ],
+    "links": [
+      {
+        "label": "Read the field note",
+        "url": "/field-notes/cybersecurity-home-lab.html"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/security-lab-notes.jpg",
+        "alt": "Cybersecurity home lab write-up",
+        "caption": "The field note documents the isolated Linux lab setup and its purpose."
+      }
+    ]
+  },
+  {
+    "slug": "web-security-practice",
+    "title": "Web Security Practice",
+    "group": "Networking & labs",
+    "category": "CONTROLLED SECURITY LABS",
+    "summary": "Hands-on exercises focused on checking authorization behavior and documenting evidence.",
+    "problem": "Understand how authentication, authorization and logging behave in web applications.",
+    "contribution": "Practiced access-control and IDOR concepts using OWASP labs, Burp Suite and Linux in controlled environments.",
+    "stack": [
+      "Access control",
+      "Linux",
+      "OWASP labs"
+    ],
+    "links": [
+      {
+        "label": "Read the field note",
+        "url": "/field-notes/idor-and-broken-access-control.html"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/security-practice-checklist.jpg",
+        "alt": "Linux security checklist field note",
+        "caption": "A related defensive systems checklist from the security practice notes."
+      }
+    ]
+  },
+  {
+    "slug": "office-network-setup",
+    "title": "Office Network Setup",
+    "group": "Networking & labs",
+    "category": "NETWORK DEPLOYMENT",
+    "summary": "An office network with separate guest, staff and management segments.",
+    "problem": "The office needed to separate access for employees, guests and network administration.",
+    "contribution": "Designed and tested the topology in Cisco Packet Tracer. Helped with the live setup under senior guidance and used Wireshark to check connectivity.",
+    "stack": [
+      "Cisco Packet Tracer",
+      "VLANs",
+      "Wireshark"
+    ],
+    "links": [
+      {
+        "label": "Read the full case study",
+        "url": "/case-studies/office-network-setup/"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/assets/projects/office-network-notes.jpg",
+        "alt": "Office Network Setup project overview",
+        "caption": "Case study describing the scope and my contribution to the office network setup."
+      },
+      {
+        "src": "/assets/projects/office-network-verification.jpg",
+        "alt": "Office Network Setup verification section",
+        "caption": "The case study explains how connectivity was checked with Wireshark after deployment."
+      }
+    ]
+  }
+]

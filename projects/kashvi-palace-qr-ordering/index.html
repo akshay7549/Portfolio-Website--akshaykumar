@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081320">
+  <title>Kashvi Palace QR Ordering | Akshay Kumar</title>
+  <meta name="description" content="A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.">
+  <link rel="canonical" href="https://theakshaydev.space/projects/kashvi-palace-qr-ordering/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kashvi Palace QR Ordering | Akshay Kumar">
+  <meta property="og:description" content="A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.">
+  <meta property="og:url" content="https://theakshaydev.space/projects/kashvi-palace-qr-ordering/">
+  <meta property="og:image" content="https://theakshaydev.space/assets/projects/kashvi-palace/room-service.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/projects.css">
+  <script src="/assets/projects.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap topbar">
+      <a href="/" class="brand">Akshay Kumar</a>
+      <nav aria-label="Main navigation">
+        <a href="/#about">About</a>
+        <a href="/projects/" aria-current="location">Projects</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/projects/">← All projects</a></nav>
+    <section class="project-hero has-cover">
+      <div class="hero-content">
+        <p class="eyebrow">HOSPITALITY · RESTAURANT OPERATIONS</p>
+        <h1>Kashvi Palace QR Ordering</h1>
+        <p class="lead">A QR ordering system that connects dining tables and hotel rooms with the kitchen and reception.</p>
+        <ul class="chips" aria-label="Technologies"><li>Angular</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Caddy</li><li>Cloudflare Tunnel</li><li>n8n</li></ul>
+        <div class="actions"><a href="https://storm-period-anything-travelers.trycloudflare.com/menu/dc7d3d52-79de-43e6-a7bd-3cc6a71744b2" class="button primary" target="_blank" rel="noopener noreferrer">Try the table demo ↗</a> <a href="https://storm-period-anything-travelers.trycloudflare.com/menu/d9cb8f7c-ecd5-4cff-ba60-bb6c85f4131a" class="button" target="_blank" rel="noopener noreferrer">Try the room-service demo ↗</a> <a href="https://github.com/satisfecho/pos" class="button" target="_blank" rel="noopener noreferrer">Satisfecho upstream project ↗</a></div>
+      </div>
+      <figure class="product-shot"><img src="/assets/projects/kashvi-palace/room-service.jpg" alt="Room 01 guest services and menu screen in Kashvi Palace" fetchpriority="high" decoding="async"></figure>
+    </section>
+    <dl class="stats"><div><dt>menu items</dt><dd>199</dd></div><div><dt>dining tables</dt><dd>10</dd></div><div><dt>room-service locations</dt><dd>19</dd></div><div><dt>reception logins</dt><dd>4</dd></div></dl>
+    <section class="detail-section">
+      <h2>Overview</h2>
+      <div class="feature-grid">
+        <div><h3>The problem</h3><p>Kashvi Palace Restaurant @99 needed one ordering flow for restaurant guests and room service. Staff had to know where every order came from and keep repeat kitchen tickets under control.</p></div>
+        <div><h3>My contribution</h3><p>I configured the Kashvi Palace deployment on the open-source Satisfecho POS, loaded the restaurant menu, added guest services and order safeguards, and verified the full flow through public HTTPS.</p></div>
+      </div>
+    </section>
+    <section class="detail-section" id="screenshots">
+      <h2>Project gallery</h2>
+      <div class="gallery-grid">
+        <figure class="shot">
+          <a href="/assets/projects/kashvi-palace/menu.jpg" data-gallery-image data-caption="Table menu with illustrative food photos, category navigation and prices.">
+            <img src="/assets/projects/kashvi-palace/menu.jpg" alt="Kashvi Palace QR guest menu showing food photos and biryani prices" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Table menu with illustrative food photos, category navigation and prices.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/assets/projects/kashvi-palace/dish.jpg" data-gallery-image data-caption="Dish details, item price and ordering controls in the guest menu.">
+            <img src="/assets/projects/kashvi-palace/dish.jpg" alt="Chicken Biryani detail in the live Kashvi ordering app" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Dish details, item price and ordering controls in the guest menu.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="/assets/projects/kashvi-palace/room-service.jpg" data-gallery-image data-caption="Room 01 opens with the matching location and guest service shortcuts.">
+            <img src="/assets/projects/kashvi-palace/room-service.jpg" alt="Room 01 guest services and menu screen in Kashvi Palace" loading="lazy" decoding="async">
+          </a>
+          <figcaption>Room 01 opens with the matching location and guest service shortcuts.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <dialog class="photo-dialog" data-gallery-dialog aria-labelledby="photo-title">
+      <div class="photo-toolbar">
+        <h2 id="photo-title">Project image</h2>
+        <button type="button" data-gallery-close aria-label="Close image">Close</button>
+      </div>
+      <img alt="">
+      <div class="photo-footer">
+        <button type="button" data-gallery-prev aria-label="Previous image">←</button>
+        <p data-gallery-caption aria-live="polite"></p>
+        <button type="button" data-gallery-next aria-label="Next image">→</button>
+      </div>
+    </dialog>
+    <section class="detail-section"><h2>Guest ordering</h2><div class="feature-grid"><div><h3>Location-specific QR</h3><p>Guests scan the QR for an active table or room and place an order without entering a PIN.</p></div><div><h3>Guest services</h3><p>The menu includes order confirmation, an estimated delivery window, waiter calls, guest Wi-Fi information and feedback.</p></div><div><h3>Payment choices</h3><p>Guests can request cash collection at their table or room, or pay cash at reception.</p></div></div></section>
+    <section class="detail-section"><h2>Kitchen and reception</h2><div class="feature-grid"><div><h3>Same ticket, correct location</h3><p>Orders reach Main Kitchen and the reception order queue with the correct table or room label.</p></div><div><h3>Repeat order controls</h3><p>Repeated checkout submissions return the original order. Quantity and submission-rate limits protect active locations from bursts.</p></div><div><h3>Kitchen order tickets</h3><p>Unchanged KOTs are blocked. A changed order can issue an updated ticket. Only an owner or manager can reprint with a reason.</p></div></div></section>
+    <section class="detail-section"><h2>Management and integrations</h2><div class="feature-grid"><div><h3>Owner dashboard</h3><p>The owner can maintain the menu and stock and review guest submissions, print activity, reprints and cancellations in Order Audit.</p></div><div><h3>Automation</h3><p>n8n prepares new-order alerts and the previous-day sales report. WhatsApp delivery needs an approved Meta sender and templates.</p></div><div><h3>Demo boundaries</h3><p>The Cloudflare preview runs from Docker and can be offline when the host is unavailable. Merchant checkout and physical printer installation are separate setup steps.</p></div></div></section>
+    <section class="detail-section"><h2>What I tested</h2><p>Public HTTPS tests placed PIN-free dining and room-service orders and matched both staff feeds. A concurrent retry added one serving, a closed location rejected orders, and the KOT tests covered duplicate blocks, updated tickets, manager reprints and cancellation audit entries. Printing was checked with the browser preview.</p></section>
+    <section class="detail-section related">
+      <h2>Related projects</h2>
+      <div class="actions"><a href="/projects/sukoon-wellness-spa/" class="button">Sukoon Wellness &amp; Spa ↗</a> <a href="/projects/stafforbit/" class="button">StaffOrbit ↗</a> <a href="/projects/sweety-voice-assistant/" class="button">Sweety Voice Assistant ↗</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <a href="/">Akshay Kumar · Portfolio</a>
+    <a href="/#contact">Contact</a>
+  </div></footer>
+</body>
+</html>

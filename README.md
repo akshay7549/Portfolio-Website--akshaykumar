@@ -1,5 +1,11 @@
 # Akshay Kumar — Portfolio
 
+## Projects
+
+The portfolio homepage links to `/projects/`, a searchable catalogue of client websites, applications and technical case studies. Each project has a shareable detail page. The Kashvi Palace QR Ordering case study includes screenshots from the actual guest menu and the scope and results of the ordering and KOT tests.
+
+Edit `projects/catalog.json` and run `python tools/build_projects.py` to regenerate the catalogue and detail pages. Images live under `assets/projects/`. The generated files are static HTML and work on Hostinger without a build step. Publish the GitHub branch through the existing Hostinger deployment and check the public URLs. The Hosting ZIP contains the same static pages and assets.
+
 ## Optional Telegram visitor alerts — 26 October 2026
 
 The two public portfolio pages load `assets/visitor-alerts.js` without any popup or floating controls. Alerts are disabled until a valid private server configuration is installed. Visitors must opt in before a notification is sent; the footer’s Privacy & analytics link opens a separate page for opt-in and withdrawal. DNT/GPC and owner exclusion are respected. This feature is a visit notification service, not an identity lookup or an online visitor dashboard.
@@ -90,4 +96,4 @@ The hosting ZIP includes these updates. GitHub source publication does not deplo
 
 Validation: browser checks at 320x740, 390x844, 768x1024 and 1440x900; zero horizontal overflow at those sizes, mobile menu and Home/Contact navigation, article dialog reading-time labels, focus containment, Escape dismissal and focus return. JavaScript syntax and local asset/anchor checks also pass.
 
-To rebuild the upload ZIP with PowerShell, run `Compress-Archive -Path index.html, web-development.html, web-development, privacy.html, robots.txt, sitemap.xml, assets, api, field-notes, case-studies, kasvi-place-demo -DestinationPath akshay-portfolio-updated-hosting.zip -Force`.
+To rebuild the upload ZIP with PowerShell, run `Compress-Archive -Path index.html, web-development.html, web-development, privacy.html, robots.txt, sitemap.xml, assets, api, field-notes, case-studies, kasvi-place-demo, projects -DestinationPath akshay-portfolio-updated-hosting.zip -Force`.
